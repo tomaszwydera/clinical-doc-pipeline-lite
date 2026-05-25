@@ -1,0 +1,4 @@
+ 
+Patient: Jan Kowalski
+Hb: 9.5
+WBC: 14.2
